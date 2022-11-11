@@ -1,3 +1,12 @@
+# Table of contents
+- [Objective](#objective)
+- [Employee sheet](#employee-sheet)
+    - [KPIs](#kpis)
+- [Measurement](#measurement)
+- [Level](#level)
+- [Patent](#patent)
+- [Achievements](#achievements)
+
 # Objective
  
 Create an easy-to-use tool that enables 360º feedback amongst project teams. It can be used during team and project inception, helping managers to find the most suitable profile for every need.
