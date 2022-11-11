@@ -1,1 +1,1 @@
-![nhanderu](https://user-images.githubusercontent.com/19278543/201427938-024df78f-68fe-4b2d-b770-234b9cbb830b.png)
+![alt2_b](https://user-images.githubusercontent.com/19278543/201428071-9d9e5b14-a0f8-4dbd-ad3b-646c59402fd1.png)
