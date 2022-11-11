@@ -1,4 +1,3 @@
-# List of terms used
 ## Table of contents
 - [General](#general)
 - [User](#user-related)
