@@ -1,9 +1,9 @@
 # List of users and their responsibilities
 
 1. [Admin](#admin)
-2. [HR](#)
-3. [Manager]()
-4. [Employee]()
+2. [HR](#hr)
+3. [Manager](#manager)
+4. [Employee](#employee)
 
 ## Common capabilities
 - Create an anonymous complaint
