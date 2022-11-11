@@ -1,7 +1,7 @@
 # Table of contents
 - [Objective](#objective)
 - [Employee sheet](#employee-sheet)
-    - [KPIs](#kpis)
+  - [KPIs](#kpis)
 - [Measurement](#measurement)
 - [Level](#level)
 - [Patent](#patent)
